@@ -595,7 +595,8 @@ request and response processed by Burp.
 * [Nuclei Template Generator Burp Plugin](https://github.com/projectdiscovery/nuclei-burp-plugin) - A BurpSuite plugin intended to help with nuclei template generation.
 * [Semgrepper](https://github.com/gand3lf/semgrepper) - The current project provides a Burp Suite extension to allow users to include Semgrep results to extend the checks in use by the passive scanner.
 * [Burptrast](https://github.com/Contrast-Security-OSS/Burptrast) - Burptrast is designed to pull endpoint information from Teamserver and import it into Burp's sitemap.
-* [Faction Burp Suite Extension ](https://github.com/factionsecurity/Faction-Burp) - This Burp Suite Extension allows you to integrate BurpSuite into the Faction assessment collaboration framework. 
+* [Faction Burp Suite Extension ](https://github.com/factionsecurity/Faction-Burp) - This Burp Suite Extension allows you to integrate BurpSuite into the Faction assessment collaboration framework.
+* [VulnDraft Bridge](https://github.com/cyberbiba0/vulndraft) - Context-menu extension that posts the selected request/response/URL to the local VulnDraft CLI listener, which builds HackerOne/Bugcrowd/Intigriti-ready Markdown and live-editable HTML/PDF reports with optional local Ollama drafting and secret auto-redaction.
 
 ## Misc
 
